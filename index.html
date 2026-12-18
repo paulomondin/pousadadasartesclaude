@@ -138,9 +138,13 @@ section{position:relative;padding:90px 0}
 .pics{position:relative;aspect-ratio:4/5}
 .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%}
 .strip::-webkit-scrollbar{display:none}
-.strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.strip img,.strip video{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;background:#06204a}
+.vbtn{position:absolute;z-index:2;right:16px;bottom:20px;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:0;border-radius:999px;background:rgba(255,255,255,.95);color:var(--navy);font:800 14px 'Nunito Sans',sans-serif;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.vbtn svg{width:16px;height:16px}
+.bath{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:#33405a;line-height:1.4}
+.bath svg{width:20px;height:20px;flex:none;color:var(--rc)}
 .pics::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(11,42,91,.88));pointer-events:none}
-.ptxt{position:absolute;left:20px;right:20px;bottom:20px;z-index:1;color:#fff;pointer-events:none}
+.ptxt{position:absolute;left:20px;right:110px;bottom:20px;z-index:1;color:#fff;pointer-events:none}
 .ptxt h3{font-size:26px}
 .ptxt p{opacity:.9;font-weight:600}
 .cap{position:absolute;z-index:1;top:16px;left:16px;background:rgba(255,255,255,.95);color:var(--navy);border-radius:999px;padding:6px 13px;font-weight:800;font-size:14px;display:flex;gap:6px;align-items:center}
@@ -307,7 +311,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--aqua)}
     <div class="collage">
       <figure class="pol p1 rv" data-speed="-0.04"><img src="img/piscina-lazer-1.jpeg" alt="Piscina da pousada" loading="lazy"><b>nossa piscina</b></figure>
       <figure class="pol p3 rv" data-speed="0.06" style="transition-delay:.15s"><img src="img/area-de-convivencia-lazer-2.jpeg" alt="Área de convivência à noite" loading="lazy"><b>noites</b></figure>
-      <figure class="pol p2 rv" data-speed="0.03" style="transition-delay:.3s"><img src="img/quarto-casal-foto-01.jpeg" alt="Quarto de casal com parede pintada" loading="lazy"><b>arte nas paredes</b></figure>
+      <figure class="pol p2 rv" data-speed="0.03" style="transition-delay:.3s"><img src="img/quarto-triplo-foto-01.jpeg" alt="Quarto triplo com parede azul" loading="lazy"><b>quartos coloridos</b></figure>
     </div>
     <div class="txt rv r">
       <span class="hand">a pousada</span>
@@ -480,6 +484,8 @@ const IC={
  leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 21c0-9 5-15 15-16-1 10-7 15-15 16zM5 21l8-8"/></svg>',
  users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8l-6.3 3.6 1.5-7.1L1.8 9.4 9 8.6z"/></svg>',
+ play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',
+ door:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17M3 21h18M15 12h.01"/></svg>',
  sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
 };
 const FACTS=[['wave','Ao lado da praia','Cerca de 200 m da areia em Vila Atlântica'],['pool','Piscina ao ar livre','Com rede para relaxar depois do mar'],['wifi','Wi-Fi grátis','Em toda a propriedade'],['leaf','Jardim e área externa','Espaço para descanso e convivência']];
@@ -487,19 +493,19 @@ const MARQ=['~200 m da praia','Piscina ao ar livre','Wi-Fi grátis','Café da ma
 const CAFE=['Opções práticas para começar bem o dia','Preparado com cuidado e atenção','Ambiente aconchegante para as refeições'];
 const q=(r,n)=>Array.from({length:n},(_,i)=>`quarto-${r}-foto-0${i+1}.jpeg`);
 const ROOMS=[
- {name:'Quarto Individual',cap:1,bed:'1 cama de solteiro',size:'5,31 m²',extra:['Banheiro compartilhado'],imgs:q('individual',2),color:'#E8651B',cname:'Laranja'},
- {name:'Quarto Casal',cap:2,bed:'1 cama de casal',size:'6,11 m²',extra:['Banheiro compartilhado'],imgs:q('casal',3),color:'#000000',cname:'Preto'},
- {name:'Quarto Triplo',cap:3,bed:'1 cama de casal + 1 de solteiro',size:'6,78 m²',extra:['Apenas 1 disponível'],imgs:q('triplo',3),color:'#0066CC',cname:'Azul'},
+ {name:'Quarto Casal',cap:2,bed:'1 cama de casal',size:'5,31 m²',extra:[],bath:'Banheiro externo, com vários boxes: lado masculino e lado feminino',imgs:q('casal-laranja',2),color:'#E8651B',cname:'Laranja'},
+ {name:'Quarto Casal',cap:2,bed:'1 cama de casal',size:'6,11 m²',extra:['Frigobar','Ventilador com controle'],bath:'Banheiro externo, com vários boxes: lado masculino e lado feminino',imgs:q('casal-preto',2),video:'quarto-casal-preto',color:'#000000',cname:'Preto'},
+ {name:'Quarto Triplo',cap:3,bed:'1 cama de casal + 1 de solteiro',size:'6,78 m²',extra:['Frigobar','Apenas 1 disponível'],imgs:q('triplo',2),video:'quarto-triplo',color:'#0066CC',cname:'Azul'},
  {name:'Quarto Quádruplo',cap:4,bed:'1 cama de casal + 1 beliche',size:'6,48 m²',extra:[],imgs:q('quadruplo-1',3),color:'#9933CC',cname:'Roxo'},
  {name:'Quarto Quádruplo',cap:4,bed:'1 cama de casal + 1 beliche',size:'10,17 m²',extra:[],imgs:q('quadruplo-2',3),color:'#00CC00',cname:'Verde'}
 ];
 const G0={
- 'Lazer':[['piscina-com-rede-lazer-5.jpeg','Piscina com rede'],['area-de-convivencia-lazer-2.jpeg','Área de convivência à noite'],['piscina-lazer-1.jpeg','Piscina'],['piscina-e-area-externa-lazer-3.jpeg','Área coberta e piscina'],['area-de-repouso-lazer-4.jpeg','Área de descanso']],
- 'Banheiros':[['banheiro-compartilhado-banheiro-1.jpeg','Banheiro compartilhado'],['banheiro-com-pias-duplas-banheiro-2.jpeg','Pias duplas'],['corredor-de-banheiros-banheiro-3.jpeg','Corredor dos banheiros']],
+ 'Lazer':[['piscina-rede-dia-lazer-6.jpeg','Piscina e rede de dia'],['piscina-noite-lazer-7.jpeg','Piscina à noite'],['piscina-com-rede-lazer-5.jpeg','Piscina com rede'],['area-de-convivencia-lazer-2.jpeg','Área de convivência à noite'],['piscina-lazer-1.jpeg','Piscina'],['piscina-e-area-externa-lazer-3.jpeg','Área coberta e piscina'],['area-de-repouso-lazer-4.jpeg','Área de descanso']],
+ 'Banheiros':[['banheiro-compartilhado-banheiro-1.jpeg','Banheiro externo'],['banheiro-com-pias-duplas-banheiro-2.jpeg','Pias duplas'],['corredor-de-banheiros-banheiro-3.jpeg','Corredor dos banheiros']],
  'Cozinha':[['cozinha-disponivel-para-hospedes.jpeg','Cozinha para hóspedes'],['cafe.jpg','Café da manhã']]
 };
 const GAL={'Tudo':[...G0['Lazer'],...G0['Banheiros'],...G0['Cozinha']],...G0};
-const roomLabel=r=>ROOMS.filter(x=>x.name===r.name).length>1?`${r.name} (${r.size})`:r.name;
+const roomLabel=r=>ROOMS.filter(x=>x.name===r.name).length>1?`${r.name} ${r.cname.toLowerCase()} (${r.size})`:r.name;
 
 $('marq').innerHTML=[0,1].map(()=>MARQ.map(t=>`<span>${t}</span>`).join('')).join('');
 $('cafe').innerHTML=CAFE.map(t=>`<li>${IC.sun}${t}</li>`).join('');
@@ -521,16 +527,18 @@ $('grate').onclick=()=>ev('rate_now','engagement','google_reviews');
 {const v=$('vsrc');v.addEventListener('error',()=>$('video').remove());v.src=VIDEO;v.parentElement.load()}
 
 $('rlist').innerHTML=ROOMS.map((r,k)=>`<article class="room rv" style="transition-delay:${Math.min(k,3)*.1}s;--rc:${r.color}">
-  <div class="pics"><div class="strip">${r.imgs.map((f,j)=>`<img src="${IMG+f}" alt="${esc(roomLabel(r))}, foto ${j+1}" loading="lazy">`).join('')}</div>
+  <div class="pics"><div class="strip">${r.imgs.map((f,j)=>`<img src="${IMG+f}" alt="${esc(roomLabel(r))}, foto ${j+1}" loading="lazy">`).join('')}${r.video?`<video src="video/${r.video}.mp4" poster="video/${r.video}.jpg" controls muted loop playsinline preload="none" aria-label="Vídeo do ${esc(roomLabel(r))}"></video>`:''}</div>
+  ${r.video?`<button type="button" class="vbtn">${IC.play}Vídeo</button>`:''}
   <span class="cap">${IC.users}${r.cap} ${r.cap>1?'pessoas':'pessoa'}</span>
-  ${r.imgs.length>1?`<div class="dots">${r.imgs.map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div>`:''}
+  ${r.imgs.length+(r.video?1:0)>1?`<div class="dots">${[...r.imgs,...(r.video?[0]:[])].map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div>`:''}
   <div class="ptxt"><h3><i class="sw" aria-hidden="true"></i>${esc(r.name)}</h3><p>${esc(r.bed)}</p></div></div>
-  <div class="rbody"><div class="tags"><span class="ctag"><i class="sw" aria-hidden="true"></i>Quarto ${esc(r.cname.toLowerCase())}</span><span>${r.size}</span>${r.extra.map(e=>`<span>${esc(e)}</span>`).join('')}</div>
+  <div class="rbody"><div class="tags"><span class="ctag"><i class="sw" aria-hidden="true"></i>Quarto ${esc(r.cname.toLowerCase())}</span><span>${r.size}</span>${r.extra.map(e=>`<span>${esc(e)}</span>`).join('')}</div>${r.bath?`<p class="bath">${IC.door}${esc(r.bath)}</p>`:''}
   <a class="btn b-warm pick" href="#reserva" data-k="${k}">Consultar disponibilidade</a></div></article>`).join('');
-$('rlist').querySelectorAll('.strip').forEach(s=>s.addEventListener('scroll',()=>{const i=Math.round(s.scrollLeft/s.clientWidth);s.parentElement.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i))},{passive:true}));
+$('rlist').querySelectorAll('.strip').forEach(s=>s.addEventListener('scroll',()=>{const i=Math.round(s.scrollLeft/s.clientWidth);s.querySelectorAll('video').forEach(v=>{if(v.offsetLeft!==Math.round(s.scrollLeft/s.clientWidth)*s.clientWidth)v.pause()});s.parentElement.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i))},{passive:true}));
 const step=d=>{const l=$('rlist'),c=l.querySelector('.room');l.scrollBy({left:d*(c.clientWidth+18),behavior:'smooth'})};
 $('rprev').onclick=()=>step(-1);$('rnext').onclick=()=>step(1);
-$('rlist').addEventListener('click',e=>{const b=e.target.closest('.pick');if(b){$('f-room').value=b.dataset.k;ev('room_consult_click','engagement',ROOMS[b.dataset.k].name)}});
+$('rlist').addEventListener('click',e=>{const vb=e.target.closest('.vbtn');if(vb){const st=vb.parentElement.querySelector('.strip'),v=st.querySelector('video');st.scrollTo({left:v.offsetLeft,behavior:'smooth'});v.play().catch(()=>{});ev('room_video_click','engagement','room_video');return}
+  const b=e.target.closest('.pick');if(b){$('f-room').value=b.dataset.k;ev('room_consult_click','engagement',ROOMS[b.dataset.k].name)}});
 
 let cur=[],li=0;
 const showLb=()=>{const [f,a]=cur[li];$('lbimg').src=IMG+f;$('lbimg').alt=a;$('lbc').textContent=`${li+1} / ${cur.length}`};
