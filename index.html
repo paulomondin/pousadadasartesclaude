@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pousada das Artes - Mongaguá/SP</title>
+<meta name="claude:search" content="Site de uma pousada de praia em Mongaguá com abertura em tela cheia animada, ondas em movimento, faixa rolante, colagem de fotos estilo polaroid, quartos em cartões deslizantes, galeria em mosaico, mapa com caminho animado até a praia e formulário de pré-reserva que abre o WhatsApp. Cores azul-cobalto, turquesa de piscina, coral e laranja do pôr do sol. Também chamado de landing page de pousada ou site de hospedagem.">
+<meta name="description" content="Pousada das Artes em Mongaguá: a cerca de 200 m da praia em Vila Atlântica, com piscina ao ar livre, Wi-Fi grátis e jardim. Pré-reserva pelo WhatsApp.">
+<meta name="google-site-verification" content="HXXEC_IjzzOQoX9mCWkL7d0gGKwcWtn3BWt8vKswtFQ">
+<meta property="og:title" content="Pousada das Artes - Mongaguá/SP">
+<meta property="og:description" content="A cerca de 200 m da praia em Vila Atlântica, com piscina ao ar livre, Wi-Fi grátis e jardim.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b2a5b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Caveat:wght@700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0BD83B71HG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-0BD83B71HG');</script>
+<style>
+:root{color-scheme:light;
+ --navy:#0b2a5b;--cobalt:#1748a6;--aqua:#2bc3da;--aqua2:#bff0f6;--coral:#f08a6c;--sun:#ee6a1f;--sun2:#ff9a3c;--sand:#f7efe4;--sand2:#fffaf3;--ink:#13203a;--mute:#56627a;
+ --warm:linear-gradient(120deg,var(--sun) 0%,var(--coral) 100%);
+ --cool:linear-gradient(160deg,var(--cobalt) 0%,var(--navy) 100%);
+ --ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--sand2);color:var(--ink);font:16px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.02;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(34px,8vw,64px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.hand{font-family:Caveat,cursive;font-weight:700;font-size:clamp(26px,5vw,34px);line-height:1;color:var(--sun);display:block;margin-bottom:6px;transform:rotate(-3deg);transform-origin:left}
+section{position:relative;padding:90px 0}
+
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:700 16px/1 "Nunito Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.97)}
+.b-warm{background:var(--warm);color:#fff;box-shadow:0 10px 26px rgba(238,106,31,.35)}
+.b-warm::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.6s 1.5s infinite}
+@keyframes shine{0%{left:-60%}35%,100%{left:130%}}
+.b-ghost{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.6);backdrop-filter:blur(8px)}
+.b-navy{background:var(--navy);color:#fff}
+.b-line{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+
+.top{position:fixed;inset:0 0 auto;z-index:30;transition:background .4s,box-shadow .4s}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:12px;transition:height .4s}
+.brand img{height:54px;width:auto;transition:height .4s;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));border-radius:8px}
+.top nav{display:none;gap:28px}
+.top nav a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;position:relative}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--aqua);transform:scaleX(0);transition:transform .3s}
+.top nav a:hover::after{transform:scaleX(1)}
+.top .btn{min-height:44px;padding:0 20px;font-size:14px}
+.top.on{background:rgba(11,42,91,.92);backdrop-filter:blur(12px);box-shadow:0 8px 30px rgba(11,42,91,.25)}
+.top.on .wrap{height:62px}.top.on .brand img{height:44px}
+@media(min-width:900px){.top nav{display:flex}}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--warm);transform-origin:left;transform:scaleX(0);z-index:31}
+
+.hero{min-height:100svh;padding:0;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy)}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:112%;object-fit:cover;object-position:center 45%;animation:kb 14s var(--ease) both}
+@keyframes kb{from{transform:scale(1.25)}to{transform:scale(1.02)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,42,91,.55) 0%,rgba(11,42,91,0) 28%,rgba(11,42,91,.1) 50%,rgba(11,42,91,.92) 100%)}
+.sunball{position:absolute;z-index:1;width:46vmin;height:46vmin;border-radius:50%;right:-12vmin;top:14vh;background:radial-gradient(circle,rgba(255,154,60,.55),rgba(240,138,108,0) 70%);animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-24px) scale(1.06)}}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:150px}
+.hero .hand{color:var(--sun2)}
+.hero h1{font-size:clamp(54px,15vw,132px);font-weight:800;line-height:.9;margin:6px 0 20px}
+.hero h1 span{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
+.hero h1 span i{display:inline-block;font-style:normal;transform:translateY(110%);animation:up 1s var(--ease) forwards}
+.hero h1 span:nth-child(2) i{animation-delay:.12s}.hero h1 span:nth-child(3) i{animation-delay:.24s;background:linear-gradient(90deg,var(--sun2),var(--coral),var(--aqua2));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes up{to{transform:none}}
+.hero .lead{font-size:clamp(18px,4.4vw,23px);max-width:28ch;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero .ctas{opacity:0;animation:fade 1s .85s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ctas .btn{flex:1 1 230px;max-width:310px}
+.cue{position:absolute;z-index:2;left:50%;bottom:96px;width:26px;height:42px;border:2px solid rgba(255,255,255,.7);border-radius:14px;transform:translateX(-50%);display:none}
+.cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:cue 1.8s infinite}
+@keyframes cue{60%{transform:translate(-50%,12px);opacity:0}100%{opacity:0}}
+@media(min-width:900px){.cue{display:block}}
+.waves{position:absolute;left:0;right:0;bottom:-2px;height:110px;z-index:2;overflow:hidden;pointer-events:none}
+.waves svg{position:absolute;bottom:0;width:200%;height:100%}
+.waves .w1{animation:sea 14s linear infinite;opacity:.35}
+.waves .w2{animation:sea 9s linear infinite reverse;opacity:.6;height:80%}
+.waves .w3{animation:sea 18s linear infinite;height:60%}
+@keyframes sea{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.marq{background:var(--warm);color:#fff;overflow:hidden;padding:16px 0;transform:rotate(-1.6deg);margin:-14px -10px 0;position:relative;z-index:3;box-shadow:0 12px 30px rgba(238,106,31,.25)}
+.marq>div{display:flex;width:max-content;animation:marq 30s linear infinite;font:800 clamp(18px,4vw,24px)/1 Outfit,sans-serif;white-space:nowrap}
+.marq span{display:flex;align-items:center;gap:40px;padding-right:40px}
+.marq span::after{content:"✦";color:var(--navy);font-size:.8em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.about{display:grid;gap:56px;align-items:center}
+.collage{position:relative;height:min(118vw,560px);max-width:520px;width:100%;margin:0 auto}
+.pol{position:absolute;margin:0;background:#fff;padding:10px 10px 38px;border-radius:6px;box-shadow:0 24px 50px rgba(11,42,91,.22);transition:transform .8s var(--ease)}
+.pol img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.pol b{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:700 22px/1 Caveat,cursive;color:var(--navy)}
+.pol.p1{width:62%;height:68%;left:0;top:4%;--r:-6deg}
+.pol.p2{width:56%;height:58%;right:0;bottom:0;--r:5deg}
+.pol.p3{width:40%;height:36%;right:4%;top:0;--r:9deg}
+.pol{transform:rotate(var(--r)) translateY(var(--py,0))}
+.about .txt p{font-size:18px;color:#33405a;margin-top:16px}
+.stat{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}
+.stat div{border-left:4px solid var(--aqua);padding-left:14px}
+.stat b{display:block;font:800 40px/1 Outfit,sans-serif;color:var(--navy)}
+.stat small{color:var(--mute);font-size:14px}
+@media(min-width:900px){.about{grid-template-columns:1fr 1fr;gap:80px}}
+
+.feat{background:var(--cool);color:#fff;overflow:hidden}
+.feat .deco{position:absolute;inset:0;width:100%;height:100%;opacity:.12;pointer-events:none}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:40px;position:relative}
+.fcard{border-radius:24px;padding:22px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px);transition:transform .4s var(--ease),background .4s,opacity .9s var(--ease)}
+.fcard:hover{transform:translateY(-6px);background:rgba(255,255,255,.12)}
+.fcard .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:var(--aqua);color:var(--navy);margin-bottom:14px}
+.fcard:nth-child(2) .ic{background:var(--sun2)}.fcard:nth-child(3) .ic{background:var(--coral)}.fcard:nth-child(4) .ic{background:#9be38f}
+.fcard svg{width:28px;height:28px}
+.fcard b{display:block;font:700 19px/1.2 Outfit,sans-serif;margin-bottom:6px}
+.fcard small{opacity:.8;font-size:14px;line-height:1.45;display:block}
+@media(min-width:900px){.fgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
+.sep{position:absolute;left:0;right:0;height:60px;pointer-events:none}
+.sep.t{top:-1px}.sep.b{bottom:-1px}
+.sep svg{width:100%;height:100%;display:block}
+
+.rooms{background:var(--sand)}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:0;background:var(--navy);color:#fff;cursor:pointer;display:grid;place-items:center;transition:transform .3s var(--ease),background .3s}
+.arrows button:hover{background:var(--sun);transform:scale(1.08)}
+.arrows svg{width:22px;height:22px}
+.rlist{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 20px 30px;margin:0 -20px;scrollbar-width:none}
+.rlist::-webkit-scrollbar{display:none}
+.room{flex:0 0 min(84%,360px);scroll-snap-align:center;background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 18px 40px rgba(11,42,91,.12);transition:transform .5s var(--ease),opacity .9s var(--ease)}
+.room.in:hover{transform:translateY(-8px)}
+.pics{position:relative;aspect-ratio:4/5}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.pics::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(11,42,91,.88));pointer-events:none}
+.ptxt{position:absolute;left:20px;right:20px;bottom:20px;z-index:1;color:#fff;pointer-events:none}
+.ptxt h3{font-size:26px}
+.ptxt p{opacity:.9;font-weight:600}
+.cap{position:absolute;z-index:1;top:16px;left:16px;background:rgba(255,255,255,.95);color:var(--navy);border-radius:999px;padding:6px 13px;font-weight:800;font-size:14px;display:flex;gap:6px;align-items:center}
+.cap svg{width:16px;height:16px}
+.dots{position:absolute;z-index:1;top:22px;right:16px;display:flex;gap:5px}
+.dots i{width:7px;height:7px;border-radius:4px;background:rgba(255,255,255,.55);transition:width .3s}
+.dots i.on{background:#fff;width:20px}
+.rbody{padding:18px 20px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--aqua2);color:var(--navy);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}
+.tags span:nth-child(2){background:var(--navy);color:#fff}
+.room{border-top:8px solid var(--rc)}
+.sw{display:inline-block;width:.8em;height:.8em;border-radius:50%;background:var(--rc);border:2px solid #fff;margin-right:8px;vertical-align:.02em;box-shadow:0 0 0 2px rgba(0,0,0,.08)}
+.tags .ctag{background:#fff;color:var(--ink);border:2px solid var(--rc);display:inline-flex;align-items:center}
+.tags .ctag .sw{border:0;box-shadow:none;margin-right:6px}
+.rbody .pick{background:var(--rc);box-shadow:none}
+.rbody .pick::after{display:none}
+.rbody .btn{margin-top:auto;min-height:50px}
+.incl{display:flex;gap:12px;align-items:center;background:#fff;border-radius:20px;padding:16px 20px;color:#33405a;font-size:15px;box-shadow:0 8px 24px rgba(11,42,91,.06)}
+.incl svg{width:28px;height:28px;color:var(--aqua);flex:none}
+
+.cafe{display:grid;gap:40px;align-items:center}
+.cafe .shot{position:relative}
+.cafe .shot img{width:100%;border-radius:30px;aspect-ratio:600/321;object-fit:cover;box-shadow:0 24px 50px rgba(11,42,91,.2)}
+.cafe .badge{position:absolute;right:-6px;bottom:-26px;width:110px;height:110px;border-radius:50%;background:var(--warm);color:#fff;display:grid;place-items:center;text-align:center;font:700 26px/1 Caveat,cursive;padding:10px;animation:spin 18s linear infinite;box-shadow:0 12px 30px rgba(238,106,31,.4)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cafe ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.cafe li{display:flex;gap:12px;align-items:center;font-size:17px}
+.cafe li svg{width:26px;height:26px;color:var(--sun);flex:none}
+@media(min-width:900px){.cafe{grid-template-columns:7fr 5fr;gap:80px}}
+
+.gal{background:var(--navy);color:#fff}
+.tabs{display:flex;gap:8px;margin:28px 0;flex-wrap:wrap}
+.tabs button{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:700 15px "Nunito Sans",sans-serif;cursor:pointer;transition:all .3s}
+.tabs button[aria-selected=true]{background:var(--aqua);color:var(--navy);border-color:var(--aqua)}
+.mas{columns:2;column-gap:12px}
+.mas button{display:block;width:100%;margin:0 0 12px;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;break-inside:avoid;position:relative;background:#123a72;opacity:0;transform:translateY(30px) scale(.97);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.mas button.in{opacity:1;transform:none}
+.mas img{width:100%;height:auto;transition:transform .7s var(--ease)}
+.mas button:hover img{transform:scale(1.07)}
+.mas button span{position:absolute;left:12px;bottom:10px;font-weight:700;font-size:13px;background:rgba(11,42,91,.7);color:#fff;padding:4px 10px;border-radius:999px;opacity:0;transform:translateY(6px);transition:all .3s}
+.mas button:hover span{opacity:1;transform:none}
+@media(min-width:900px){.mas{columns:3;column-gap:16px}.mas button{margin-bottom:16px}}
+.video{margin-top:40px;display:grid;gap:20px;align-items:center}
+.video .vbox{border-radius:24px;overflow:hidden;background:#06204a;aspect-ratio:16/9}
+.video video{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.video{grid-template-columns:3fr 2fr}}
+
+.lb{position:fixed;inset:0;z-index:60;background:rgba(6,22,48,.95);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .35s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:100%;max-height:86vh;border-radius:12px;transform:scale(.94);transition:transform .45s var(--ease)}
+.lb.open img{transform:none}
+.lb button{position:absolute;width:50px;height:50px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;cursor:pointer;display:grid;place-items:center}
+.lb button svg{width:22px;height:22px}
+.lb .x{top:16px;right:16px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+.lb .n{position:absolute;bottom:18px;color:#fff;font-size:14px}
+
+.rev{background:var(--sand2);text-align:center;overflow:hidden}
+.rev .box{max-width:760px;margin:0 auto;position:relative}
+.rev .hand{transform-origin:center}
+.stars{display:flex;justify-content:center;gap:6px;color:var(--sun);margin:16px 0 18px}
+.stars svg{width:34px;height:34px;opacity:0;transform:scale(.3) rotate(-30deg);transition:all .6s var(--ease)}
+.rv.in .stars svg{opacity:1;transform:none}
+.stars svg:nth-child(2){transition-delay:.1s}.stars svg:nth-child(3){transition-delay:.2s}.stars svg:nth-child(4){transition-delay:.3s}.stars svg:nth-child(5){transition-delay:.4s}
+.rev .sub{color:var(--mute);font-size:18px;max-width:48ch;margin:14px auto 0}
+.rev .ctas{justify-content:center}
+
+.loc{background:var(--cool);color:#fff;overflow:hidden}
+.locg{display:grid;gap:26px;align-items:stretch;margin-top:36px}
+.mapart{background:#0f3772;border-radius:28px;overflow:hidden;min-height:300px}
+.mapart svg{width:100%;height:100%;display:block}
+.route{stroke-dasharray:160;stroke-dashoffset:160;transition:stroke-dashoffset 2.4s .3s var(--ease)}
+.in .route{stroke-dashoffset:0}
+.pin{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.foam{animation:sea2 6s ease-in-out infinite}
+@keyframes sea2{50%{transform:translateX(-30px)}}
+.addr{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:22px}
+.row{display:flex;gap:14px}
+.row svg{width:26px;height:26px;color:var(--aqua);flex:none;margin-top:2px}
+.row b{display:block;font-size:14px;opacity:.75;font-weight:700}
+.big{font:800 56px/1 Outfit,sans-serif;color:var(--aqua)}
+.addr .ctas{margin-top:auto}.addr .ctas .btn{max-width:none}
+@media(min-width:900px){.locg{grid-template-columns:3fr 2fr}}
+
+.res{background:linear-gradient(150deg,#ff9a3c 0%,#ee6a1f 40%,#c94a3a 100%);color:#fff;overflow:hidden}
+.res .sunring{position:absolute;width:90vmin;height:90vmin;border-radius:50%;border:2px solid rgba(255,255,255,.18);left:-30vmin;bottom:-50vmin;animation:float 12s ease-in-out infinite}
+.res .sunring.s2{width:60vmin;height:60vmin;left:-15vmin;bottom:-35vmin;animation-delay:-4s}
+.resg{display:grid;gap:34px;position:relative}
+.res .hand{color:#fff}
+.steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px;font-size:17px}
+.steps li{display:flex;gap:14px;align-items:center}
+.steps b{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--sun);display:grid;place-items:center;flex:none;font:800 17px Outfit,sans-serif}
+form{background:#fff;color:var(--ink);border-radius:30px;padding:26px;display:grid;gap:16px;box-shadow:0 30px 60px rgba(120,30,10,.3)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+label{display:grid;gap:6px;font-weight:700;font-size:14px;color:var(--navy)}
+input,select{font:16px "Nunito Sans",sans-serif;min-height:52px;padding:0 14px;border:2px solid #ebe2d4;border-radius:14px;background:var(--sand2);color:var(--ink);width:100%;transition:border-color .25s,box-shadow .25s}
+input:focus,select:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(43,195,218,.2)}
+.err{color:#c0392b;font-size:13px;font-weight:700}
+.ages{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:10px}
+.ok{display:none;background:#e9f8ef;border-radius:14px;padding:14px;color:#14532d;font-weight:700}
+.ok a{color:#128c4a}
+@media(min-width:900px){.resg{grid-template-columns:5fr 6fr;align-items:center;gap:70px}}
+
+footer{background:#061b3d;color:rgba(255,255,255,.78);padding:56px 0 110px;font-size:15px}
+.fg{display:grid;gap:28px}
+footer img{height:70px;width:auto;margin-bottom:14px;border-radius:8px}
+footer h3{color:#fff;margin-bottom:12px;font-size:18px}
+footer a{text-decoration:none}footer a:hover{color:var(--aqua)}
+.fl{display:grid;gap:8px}
+.bot{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px 24px;font-size:14px;color:rgba(255,255,255,.55)}
+@media(min-width:900px){.fg{grid-template-columns:2fr 1fr 1fr}}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;width:62px;height:62px;border-radius:50%;background:#1faa59;color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.3);transform:scale(0);animation:pop .6s 1.6s var(--ease) forwards}
+.fab svg{width:32px;height:32px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:#1faa59;animation:pulse 2.4s infinite;z-index:-1}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.7);opacity:0}}
+@keyframes pop{to{transform:scale(1)}}
+
+.rv{opacity:0;transition:opacity .9s var(--ease),transform .9s var(--ease);transform:translateY(40px)}
+.rv.l{transform:translateX(-50px)}.rv.r{transform:translateX(50px)}.rv.z{transform:scale(.9)}
+.rv.in{opacity:1;transform:none}
+.pol.rv{opacity:0;transform:rotate(0) translateY(60px) scale(.9)}
+.pol.rv.in{opacity:1;transform:rotate(var(--r)) translateY(var(--py,0))}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.rv,.mas button{opacity:1!important;transform:none!important}.pol.rv{opacity:1!important;transform:rotate(var(--r))!important}.hero h1 span i{transform:none}.hero .lead,.hero .ctas{opacity:1}.fab{transform:none}.route{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Pousada das Artes, início"><img src="img/logo.png" alt="Pousada das Artes"></a>
+    <nav><a href="#pousada">A pousada</a><a href="#quartos">Quartos</a><a href="#fotos">Fotos</a><a href="#local">Localização</a></nav>
+    <a class="btn b-warm" href="#reserva">Pré-reserva</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="bg"><picture><source media="(min-width:900px) and (orientation:landscape)" srcset="img/piscina-e-area-externa-lazer-3.jpeg"><img id="heroimg" src="img/piscina-com-rede-lazer-5.jpeg" alt="Piscina da Pousada das Artes com rede, coqueiros e céu azul"></picture></div>
+  <div class="sunball"></div>
+  <div class="wrap">
+    <span class="hand">Vila Atlântica · Mongaguá</span>
+    <h1><span><i>Pousada</i></span> <span><i>das</i></span> <span><i>Artes</i></span></h1>
+    <p class="lead">Rede, piscina e o mar a 3 minutos a pé. Seu descanso no litoral começa aqui.</p>
+    <div class="ctas">
+      <a class="btn b-warm wa" href="#" data-msg="Olá! Gostaria de fazer uma pré-reserva na Pousada das Artes." data-ev="hero_whatsapp_click" target="_blank" rel="noopener"></a>
+      <a class="btn b-ghost" href="#quartos">Ver os quartos</a>
+    </div>
+  </div>
+  <div class="cue"></div>
+  <div class="waves">
+    <svg class="w1" viewBox="0 0 2880 110" preserveAspectRatio="none"><path fill="#2bc3da" d="M0 60c240-40 480-40 720 0s480 40 720 0 480-40 720 0 480 40 720 0v50H0z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 110" preserveAspectRatio="none"><path fill="#bff0f6" d="M0 70c180-30 360-30 540 0s360 30 540 0 360-30 540 0 360 30 540 0 360-30 540 0 360 30 540 0v40H0z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 110" preserveAspectRatio="none"><path fill="#fffaf3" d="M0 64c240-28 480-28 720 0s480 28 720 0 480-28 720 0 480 28 720 0v46H0z"/></svg>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<section id="pousada">
+  <div class="wrap about">
+    <div class="collage">
+      <figure class="pol p1 rv" data-speed="-0.04"><img src="img/piscina-lazer-1.jpeg" alt="Piscina da pousada" loading="lazy"><b>nossa piscina</b></figure>
+      <figure class="pol p3 rv" data-speed="0.06" style="transition-delay:.15s"><img src="img/area-de-convivencia-lazer-2.jpeg" alt="Área de convivência à noite" loading="lazy"><b>noites</b></figure>
+      <figure class="pol p2 rv" data-speed="0.03" style="transition-delay:.3s"><img src="img/quarto-casal-foto-01.jpeg" alt="Quarto de casal com parede pintada" loading="lazy"><b>arte nas paredes</b></figure>
+    </div>
+    <div class="txt rv r">
+      <span class="hand">a pousada</span>
+      <h2>Simples, colorida e pertinho do mar</h2>
+      <p>A Pousada das Artes fica em Vila Atlântica, em Mongaguá, ao lado da praia. Tem quartos aconchegantes, piscina ao ar livre, Wi-Fi grátis em toda a propriedade e um jardim para descansar.</p>
+      <p>É o lugar para um fim de semana em família, uma escapada a dois ou um encontro com amigos.</p>
+      <div class="stat"><div><b data-count="200">200</b><small>metros até a praia</small></div><div><b data-count="5">5</b><small>tipos de quarto</small></div><div><b data-count="3">3</b><small>minutos a pé</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="sep t"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#fffaf3" d="M0 0h1440v20c-240 40-480 40-720 10S240-10 0 30z"/></svg></div>
+  <svg class="deco" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.2"><path d="M200 40L360 360H40z"/><path d="M200 90L320 330H80z"/><path d="M200 140L280 300H120z"/><circle cx="330" cy="80" r="40"/><circle cx="330" cy="80" r="60"/></g></svg>
+  <div class="wrap">
+    <span class="hand" style="color:var(--sun2)">tudo isso incluso</span>
+    <h2 class="rv">O que você encontra aqui</h2>
+    <div class="fgrid" id="facts"></div>
+  </div>
+  <div class="sep b"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#f7efe4" d="M0 60h1440V30c-240-40-480-40-720-10S240 70 0 30z"/></svg></div>
+</section>
+
+<section class="rooms" id="quartos">
+  <div class="wrap">
+    <div class="rhead">
+      <div class="rv"><span class="hand">acomodações</span><h2>Escolha seu quarto</h2></div>
+      <div class="arrows"><button type="button" id="rprev" aria-label="Quarto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button><button type="button" id="rnext" aria-label="Próximo quarto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
+    </div>
+    <div class="rlist" id="rlist"></div>
+    <p class="incl rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Em todos os quartos:</b> TV, ventilador, Wi-Fi, toalhas e papel higiênico, com cozinha para os hóspedes e área de refeições externa.</span></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap cafe">
+    <div class="shot rv l"><img src="img/cafe.jpg" alt="Café da manhã da pousada" loading="lazy"><div class="badge">bom dia!</div></div>
+    <div class="rv r">
+      <span class="hand">café da manhã</span>
+      <h2>Energia para o dia de praia</h2>
+      <ul id="cafe"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="gal" id="fotos">
+  <div class="sep t"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#fffaf3" d="M0 0h1440v30c-240 30-480 30-720 0S240 0 0 30z"/></svg></div>
+  <div class="wrap">
+    <span class="hand" style="color:var(--aqua)">galeria</span>
+    <h2 class="rv">Conheça cada cantinho</h2>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="mas" id="grid"></div>
+    <div class="video" id="video">
+      <div class="vbox"><video controls preload="metadata" playsinline><source id="vsrc" type="video/mp4"></video></div>
+      <div><h3 style="font-size:30px">Tour em vídeo</h3><p style="opacity:.8;margin-top:10px">Veja a piscina, os ambientes e as áreas comuns antes de chegar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" id="avaliacoes">
+  <div class="wrap">
+    <div class="box rv z">
+      <span class="hand">quem já veio</span>
+      <h2>O que os hóspedes dizem</h2>
+      <div class="stars" id="stars"></div>
+      <p class="sub">Leia as avaliações de quem já se hospedou na Pousada das Artes, direto no Google.</p>
+      <div class="ctas"><a class="btn b-navy" id="gview" href="#" target="_blank" rel="noopener">Ver avaliações no Google</a><a class="btn b-line" id="grate" href="#" target="_blank" rel="noopener">Avaliar a pousada</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="loc" id="local">
+  <div class="sep t"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="#fffaf3" d="M0 0h1440v24c-200 36-460 36-720 6S220 0 0 36z"/></svg></div>
+  <div class="wrap">
+    <span class="hand" style="color:var(--sun2)">localização</span>
+    <h2 class="rv">Da pousada até o mar em 3 minutos</h2>
+    <div class="locg">
+      <div class="mapart rv l" id="mapart">
+        <svg viewBox="0 0 600 380" role="img" aria-label="Caminho a pé da pousada até a praia, cerca de 200 metros" preserveAspectRatio="xMidYMid slice">
+          <rect width="600" height="380" fill="#0f3772"/>
+          <g stroke="#1b4a8e" stroke-width="1"><path d="M0 40h600M0 80h600M0 200h600M100 0v240M220 0v240M420 0v240M520 0v240"/></g>
+          <rect x="0" y="122" width="600" height="30" fill="#1d5299"/>
+          <text x="20" y="142" font-family="Nunito Sans,sans-serif" font-size="14" font-weight="700" fill="#bff0f6">Av. São Paulo</text>
+          <path d="M0 250C120 232 220 262 330 248S520 230 600 242V380H0Z" fill="#f7efe4"/>
+          <path d="M0 292C110 276 220 302 330 290S520 272 600 284V380H0Z" fill="#2bc3da"/>
+          <g class="foam"><path d="M-40 312C80 300 190 322 300 312S500 298 640 306" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/></g>
+          <path d="M-40 345C80 335 190 352 300 345S500 334 640 340" stroke="#bff0f6" stroke-width="2" fill="none" opacity=".6"/>
+          <path class="route" d="M300 116C300 170 320 200 300 268" stroke="#ff9a3c" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <g class="pin"><circle cx="300" cy="80" r="26" fill="#ee6a1f"/><path d="M289 84h22v12h-22zM286 86l14-12 14 12" fill="#fff"/></g>
+          <text x="338" y="78" font-family="Outfit,sans-serif" font-size="18" font-weight="800" fill="#fff">Pousada das Artes</text>
+          <text x="338" y="99" font-family="Nunito Sans,sans-serif" font-size="14" fill="#bff0f6">nº 4205</text>
+          <rect x="318" y="186" rx="15" width="132" height="30" fill="#ee6a1f"/>
+          <text x="384" y="206" text-anchor="middle" font-family="Nunito Sans,sans-serif" font-size="14" font-weight="700" fill="#fff">~200 m a pé</text>
+          <text x="300" y="368" text-anchor="middle" font-family="Outfit,sans-serif" font-size="17" font-weight="800" fill="#0b2a5b">Praia de Vila Atlântica</text>
+        </svg>
+      </div>
+      <div class="addr rv r">
+        <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Endereço</b><span id="addr"></span></div></div>
+        <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 18c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/></svg><div><b>Até a praia</b><span class="big" data-count="3">3</span> <span>min a pé, cerca de 200 m</span></div></div>
+        <div class="ctas"><a class="btn b-warm" id="gmaps" href="#" target="_blank" rel="noopener">Abrir no Google Maps</a><a class="btn b-ghost" id="waze" href="#" target="_blank" rel="noopener">Abrir no Waze</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="res" id="reserva">
+  <div class="sunring"></div><div class="sunring s2"></div>
+  <div class="wrap resg">
+    <div class="rv l">
+      <span class="hand">pré-reserva</span>
+      <h2>Consulte datas e valores pelo WhatsApp</h2>
+      <ol class="steps"><li><b>1</b>Escolha as datas e quantas pessoas</li><li><b>2</b>Toque em enviar e o WhatsApp abre com tudo preenchido</li><li><b>3</b>A pousada responde com valores e disponibilidade</li></ol>
+    </div>
+    <form id="form" class="rv r" novalidate>
+      <label>Nome completo<input id="f-name" autocomplete="name" placeholder="Seu nome"><span class="err" id="e-name"></span></label>
+      <div class="two">
+        <label>Check-in<input id="f-in" type="date"><span class="err" id="e-in"></span></label>
+        <label>Check-out<input id="f-out" type="date"><span class="err" id="e-out"></span></label>
+      </div>
+      <div class="two">
+        <label>Adultos<select id="f-ad"></select></label>
+        <label>Crianças<select id="f-ch"></select></label>
+      </div>
+      <label>Quarto de interesse<select id="f-room"><option value="">Sem preferência</option></select></label>
+      <div class="ages" id="ages"></div>
+      <button class="btn b-warm" type="submit" id="send"></button>
+      <div class="ok" id="ok">Sua mensagem está pronta. Se o WhatsApp não abriu, <a id="oklink" href="#" target="_blank" rel="noopener">toque aqui para enviar</a>.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><img src="img/logo.png" alt="Pousada das Artes" loading="lazy"><p>Hospedagem aconchegante ao lado da praia em Mongaguá, com piscina, Wi-Fi grátis e jardim.</p></div>
+      <div class="fl"><h3>Contato</h3><a class="wa" href="#" data-msg="Olá! Gostaria de fazer uma pré-reserva na Pousada das Artes." data-ev="footer_whatsapp_click" data-plain="1" target="_blank" rel="noopener">WhatsApp (13) 99619-2903</a><a id="faddr" href="#" target="_blank" rel="noopener"></a></div>
+      <div class="fl"><h3>Navegue</h3><a href="#quartos">Quartos</a><a href="#fotos">Fotos</a><a href="#local">Localização</a><a href="#reserva">Pré-reserva</a></div>
+    </div>
+    <div class="bot"><span>© 2026 Pousada das Artes</span><span>Pré-reservas pelo WhatsApp</span><a href="https://www.agilizasite.com.br" target="_blank" rel="noopener">Desenvolvido por agiliza site</a></div>
+  </div>
+</footer>
+
+<a class="fab wa" href="#" data-msg="Olá! Gostaria de fazer uma pré-reserva na Pousada das Artes." data-ev="floating_whatsapp_click" data-icon="0" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <img id="lbimg" alt="">
+  <button class="x" id="lbx" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="pv" id="lbp" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <button class="nx" id="lbn" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg></button>
+  <span class="n" id="lbc"></span>
+</div>
+
+<script>
+{
+const IMG='img/';
+const VIDEO='https://files.manuscdn.com/user_upload_by_module/session_file/310419663031854887/aniuqRrpHOFjRjXI.mp4';
+const WA='5513996192903';
+const ADDRESS='Av. São Paulo, 4205 - Vila Atlântica, Mongaguá - SP, 11730-000';
+const GREV='https://www.google.com/travel/search?q=Pousada%20das%20Artes%202%20%20%20Mongagu%C3%A1&qs=MidDaGtJX19tYjBNZmZ6YlZkR2cwdlp5OHhNV3hzTXpWNk0zTTNFQUU4DUgA&ts=CAEaOgocEhoKDS9nLzExYnhmemp2eXo6CU1vbmRhZ3XDoRIaEhQKBwjqDxACGAUSBwjqDxACGAcYAjICCAIqBwoFOgNCUkw&ap=KigKEgmQkz5BOUo4wBEb-oIxVGRHwBISCRS5sU_u7jfAERv6grFCQUfAMAC6AQdyZXZpZXdz';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ev=(name,cat,label)=>{try{window.gtag&&gtag('event',name,{event_category:cat,event_label:label})}catch(e){}};
+const waUrl=msg=>`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const IC={
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>',
+ wave:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 8c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 14c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2M2 20c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 2-2 4-2"/></svg>',
+ pool:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 16V5a2 2 0 0 1 4 0M16 16V5a2 2 0 0 0-4 0M8 9h8M8 13h8M2 20c2 0 2-1.5 4-1.5S8 20 10 20s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5"/></svg>',
+ wifi:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1" fill="currentColor"/></svg>',
+ leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 21c0-9 5-15 15-16-1 10-7 15-15 16zM5 21l8-8"/></svg>',
+ users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8l-6.3 3.6 1.5-7.1L1.8 9.4 9 8.6z"/></svg>',
+ sun:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>'
+};
+const FACTS=[['wave','Ao lado da praia','Cerca de 200 m da areia em Vila Atlântica'],['pool','Piscina ao ar livre','Com rede para relaxar depois do mar'],['wifi','Wi-Fi grátis','Em toda a propriedade'],['leaf','Jardim e área externa','Espaço para descanso e convivência']];
+const MARQ=['~200 m da praia','Piscina ao ar livre','Wi-Fi grátis','Café da manhã','Cozinha para hóspedes','Jardim','Mongaguá/SP'];
+const CAFE=['Opções práticas para começar bem o dia','Preparado com cuidado e atenção','Ambiente aconchegante para as refeições'];
+const q=(r,n)=>Array.from({length:n},(_,i)=>`quarto-${r}-foto-0${i+1}.jpeg`);
+const ROOMS=[
+ {name:'Quarto Individual',cap:1,bed:'1 cama de solteiro',size:'5,31 m²',extra:['Banheiro compartilhado'],imgs:q('individual',2),color:'#E8651B',cname:'Laranja'},
+ {name:'Quarto Casal',cap:2,bed:'1 cama de casal',size:'6,11 m²',extra:['Banheiro compartilhado'],imgs:q('casal',3),color:'#000000',cname:'Preto'},
+ {name:'Quarto Triplo',cap:3,bed:'1 cama de casal + 1 de solteiro',size:'6,78 m²',extra:['Apenas 1 disponível'],imgs:q('triplo',3),color:'#0066CC',cname:'Azul'},
+ {name:'Quarto Quádruplo',cap:4,bed:'1 cama de casal + 1 beliche',size:'6,48 m²',extra:[],imgs:q('quadruplo-1',3),color:'#9933CC',cname:'Roxo'},
+ {name:'Quarto Quádruplo',cap:4,bed:'1 cama de casal + 1 beliche',size:'10,17 m²',extra:[],imgs:q('quadruplo-2',3),color:'#00CC00',cname:'Verde'}
+];
+const G0={
+ 'Lazer':[['piscina-com-rede-lazer-5.jpeg','Piscina com rede'],['area-de-convivencia-lazer-2.jpeg','Área de convivência à noite'],['piscina-lazer-1.jpeg','Piscina'],['piscina-e-area-externa-lazer-3.jpeg','Área coberta e piscina'],['area-de-repouso-lazer-4.jpeg','Área de descanso']],
+ 'Banheiros':[['banheiro-compartilhado-banheiro-1.jpeg','Banheiro compartilhado'],['banheiro-com-pias-duplas-banheiro-2.jpeg','Pias duplas'],['corredor-de-banheiros-banheiro-3.jpeg','Corredor dos banheiros']],
+ 'Cozinha':[['cozinha-disponivel-para-hospedes.jpeg','Cozinha para hóspedes'],['cafe.jpg','Café da manhã']]
+};
+const GAL={'Tudo':[...G0['Lazer'],...G0['Banheiros'],...G0['Cozinha']],...G0};
+const roomLabel=r=>ROOMS.filter(x=>x.name===r.name).length>1?`${r.name} (${r.size})`:r.name;
+
+$('marq').innerHTML=[0,1].map(()=>MARQ.map(t=>`<span>${t}</span>`).join('')).join('');
+$('cafe').innerHTML=CAFE.map(t=>`<li>${IC.sun}${t}</li>`).join('');
+$('facts').innerHTML=FACTS.map(([i,t,d],k)=>`<div class="fcard rv" style="transition-delay:${k*.12}s"><div class="ic">${IC[i]}</div><b>${t}</b><small>${d}</small></div>`).join('');
+$('stars').innerHTML=IC.star.repeat(5);
+document.querySelectorAll('a.wa').forEach(a=>{
+  a.href=waUrl(a.dataset.msg);
+  if(a.dataset.icon==='0')a.innerHTML=IC.wa;else if(!a.dataset.plain)a.innerHTML=IC.wa+'Chamar no WhatsApp';
+  a.addEventListener('click',()=>ev(a.dataset.ev,'engagement','whatsapp'));
+});
+const maps='https://www.google.com/maps/search/'+encodeURIComponent(ADDRESS);
+$('gmaps').href=maps;$('faddr').href=maps;$('faddr').textContent=ADDRESS;$('addr').textContent=ADDRESS;
+$('waze').href='https://waze.com/ul?q='+encodeURIComponent(ADDRESS);
+$('gmaps').onclick=()=>ev('google_maps_click','engagement','location');
+$('waze').onclick=()=>ev('waze_click','engagement','location');
+$('gview').href=GREV;$('grate').href=GREV;
+$('gview').onclick=()=>ev('view_reviews','engagement','google_reviews');
+$('grate').onclick=()=>ev('rate_now','engagement','google_reviews');
+{const v=$('vsrc');v.addEventListener('error',()=>$('video').remove());v.src=VIDEO;v.parentElement.load()}
+
+$('rlist').innerHTML=ROOMS.map((r,k)=>`<article class="room rv" style="transition-delay:${Math.min(k,3)*.1}s;--rc:${r.color}">
+  <div class="pics"><div class="strip">${r.imgs.map((f,j)=>`<img src="${IMG+f}" alt="${esc(roomLabel(r))}, foto ${j+1}" loading="lazy">`).join('')}</div>
+  <span class="cap">${IC.users}${r.cap} ${r.cap>1?'pessoas':'pessoa'}</span>
+  ${r.imgs.length>1?`<div class="dots">${r.imgs.map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div>`:''}
+  <div class="ptxt"><h3><i class="sw" aria-hidden="true"></i>${esc(r.name)}</h3><p>${esc(r.bed)}</p></div></div>
+  <div class="rbody"><div class="tags"><span class="ctag"><i class="sw" aria-hidden="true"></i>Quarto ${esc(r.cname.toLowerCase())}</span><span>${r.size}</span>${r.extra.map(e=>`<span>${esc(e)}</span>`).join('')}</div>
+  <a class="btn b-warm pick" href="#reserva" data-k="${k}">Consultar disponibilidade</a></div></article>`).join('');
+$('rlist').querySelectorAll('.strip').forEach(s=>s.addEventListener('scroll',()=>{const i=Math.round(s.scrollLeft/s.clientWidth);s.parentElement.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i))},{passive:true}));
+const step=d=>{const l=$('rlist'),c=l.querySelector('.room');l.scrollBy({left:d*(c.clientWidth+18),behavior:'smooth'})};
+$('rprev').onclick=()=>step(-1);$('rnext').onclick=()=>step(1);
+$('rlist').addEventListener('click',e=>{const b=e.target.closest('.pick');if(b){$('f-room').value=b.dataset.k;ev('room_consult_click','engagement',ROOMS[b.dataset.k].name)}});
+
+let cur=[],li=0;
+const showLb=()=>{const [f,a]=cur[li];$('lbimg').src=IMG+f;$('lbimg').alt=a;$('lbc').textContent=`${li+1} / ${cur.length}`};
+const openLb=i=>{li=i;showLb();$('lb').classList.add('open');$('lbx').focus()};
+const closeLb=()=>$('lb').classList.remove('open');
+const move=d=>{li=(li+d+cur.length)%cur.length;showLb()};
+$('lbx').onclick=closeLb;$('lbp').onclick=()=>move(-1);$('lbn').onclick=()=>move(1);
+$('lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLb()});
+addEventListener('keydown',e=>{if(!$('lb').classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)});
+const gio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');gio.unobserve(x.target)}}),{threshold:.1});
+const showCat=c=>{cur=GAL[c];$('tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.c===c));
+  $('grid').innerHTML=cur.map(([f,a],i)=>`<button type="button" data-i="${i}" aria-label="Ampliar: ${esc(a)}" style="transition-delay:${(i%3)*.08}s"><img src="${IMG+f}" alt="${esc(a)}" loading="lazy"><span>${esc(a)}</span></button>`).join('');
+  $('grid').querySelectorAll('button').forEach(b=>gio.observe(b))};
+$('tabs').innerHTML=Object.keys(GAL).map(c=>`<button type="button" role="tab" data-c="${c}">${c}</button>`).join('');
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)showCat(b.dataset.c)};
+$('grid').onclick=e=>{const b=e.target.closest('button');if(b)openLb(+b.dataset.i)};
+showCat('Tudo');
+
+$('f-ad').innerHTML=[1,2,3,4,5,6,7,8].map(n=>`<option value="${n}">${n} ${n>1?'adultos':'adulto'}</option>`).join('');
+$('f-ch').innerHTML=[0,1,2,3,4,5].map(n=>`<option value="${n}">${n} ${n===1?'criança':'crianças'}</option>`).join('');
+$('f-room').innerHTML+=ROOMS.map((r,k)=>`<option value="${k}">${esc(roomLabel(r))}</option>`).join('');
+$('send').innerHTML=IC.wa+'Enviar pré-reserva no WhatsApp';
+const today=new Date();const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+$('f-in').min=iso(today);$('f-out').min=iso(today);
+$('f-in').addEventListener('change',()=>{if($('f-in').value)$('f-out').min=$('f-in').value});
+const drawAges=()=>{const n=+$('f-ch').value,old=[...$('ages').querySelectorAll('input')].map(i=>i.value);
+  $('ages').innerHTML=Array.from({length:n},(_,i)=>`<label>Idade ${i+1}<input id="age-${i}" type="number" min="0" max="17" inputmode="numeric" value="${esc(old[i]||'')}" placeholder="anos"></label>`).join('')};
+$('f-ch').addEventListener('change',drawAges);
+const br=s=>{const [y,m,d]=s.split('-');return `${d}/${m}/${y}`};
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=$('f-name').value.trim(),ci=$('f-in').value,co=$('f-out').value;
+  const er={name:name?'':'Digite seu nome',in:ci?'':'Escolha a data de entrada',out:co?'':'Escolha a data de saída'};
+  if(ci&&co&&co<=ci)er.out='A saída precisa ser depois da entrada';
+  $('e-name').textContent=er.name;$('e-in').textContent=er.in;$('e-out').textContent=er.out;
+  if(er.name||er.in||er.out)return;
+  const ch=+$('f-ch').value,ages=[...$('ages').querySelectorAll('input')].map(i=>i.value||'?');
+  const room=$('f-room').value===''?'':`\nQuarto de interesse: ${roomLabel(ROOMS[$('f-room').value])}`;
+  const msg=`Olá! Meu nome é ${name}. Quero fazer uma pré-reserva na Pousada das Artes (Mongaguá).
+Check-in: ${br(ci)}
+Check-out: ${br(co)}
+Adultos: ${$('f-ad').value}
+Crianças: ${ch?`${ch} (idades: ${ages.join(', ')})`:'Nenhuma'}${room}
+Pode me informar valores e disponibilidade?`;
+  const url=waUrl(msg);$('oklink').href=url;$('ok').style.display='block';
+  ev('pre_reservation_submit','conversion','whatsapp_form');
+  try{window.open(url,'_blank')}catch(x){}
+});
+
+const count=el=>{const to=+el.dataset.count;if(reduce)return;const t0=performance.now(),d=1400;el.textContent='0';
+  const tick=t=>{const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,#mapart').forEach(el=>io.observe(el));
+const par=[...document.querySelectorAll('[data-speed]')];
+const bar=$('top'),prog=$('prog'),hero=$('heroimg');
+let ticking=false;
+const onS=()=>{ticking=false;const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.classList.toggle('on',y>40);prog.style.transform=`scaleX(${h>0?y/h:0})`;
+  if(reduce)return;
+  if(y<innerHeight)hero.style.translate=`0 ${y*.3}px`;
+  par.forEach(el=>{const r=el.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;el.style.setProperty('--py',`${(c*+el.dataset.speed).toFixed(1)}px`)})};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onS)}},{passive:true});onS();
+}
+</script>
+</body>
+</html>
